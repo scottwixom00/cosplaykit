@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CosplayKit - Cosplay Materials & Build Kits</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="CosplayKit helps you find the best cosplay materials, build kits, and supplies for armor, wigs, props, and costumes." />
+</head>
+<body>
+
+ <header>
+  <h1>CosplayKit</h1>
+  <p>Find the best materials and build kits for your next cosplay.</p>
+</header>
+
+<section class="tagline">
+  <h2>Build Better Cosplays</h2>
+  <p>Curated materials, beginner guides, and pro-level kits in one place.</p>
+</section>
+
+  <main>
+    <section class="top-panel">
+      <input 
+        type="text" 
+        id="searchInput" 
+        placeholder="Search foam, wig, armor, Gojo, paint..."
+        oninput="searchItems()"
+      />
+
+      <div class="mode-toggle">
+        <button onclick="setMode('beginner')" id="beginnerBtn" class="active">Beginner Mode</button>
+        <button onclick="setMode('pro')" id="proBtn">Pro Mode</button>
+      </div>
+    </section>
+
+    <section class="hero">
+      <h2>Project Kits</h2>
+      <div class="buttons">
+        <button onclick="showProject('armor')">Armor Build</button>
+        <button onclick="showProject('wig')">Wig Styling</button>
+        <button onclick="showProject('prop')">Prop Weapon</button>
+        <button onclick="showProject('fabric')">Fabric Outfit</button>
+        <button onclick="showProject('makeup')">Makeup Look</button>
+      </div>
+    </section>
+
+    <section class="hero">
+      <h2>Character Builds</h2>
+      <div class="buttons">
+        <button onclick="showCharacter('gojo')">Gojo</button>
+        <button onclick="showCharacter('spiderman')">Spider-Man</button>
+        <button onclick="showCharacter('tanjiro')">Tanjiro</button>
+        <button onclick="showCharacter('sukuna')">Sukuna</button>
+<button onclick="showCharacter('maki')">Maki</button>
+<button onclick="showCharacter('batman')">Batman</button>
+      </div>
+    </section>
+
+    <section class="results">
+      <h2 id="project-title">Choose a project or character build</h2>
+      <p id="mode-description">Beginner Mode shows safer, easier, more affordable options.</p>
+
+      <div id="materials-list"></div>
+
+      <h3 id="total-cost"></h3>
+
+      <div id="avoid-section"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Cosplay Supply Finder © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
